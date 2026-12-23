@@ -1,0 +1,15 @@
+{
+  "name": "brendan-black",
+  "description": "Claude Code plugins by Brendan Black.",
+  "owner": {
+    "name": "Brendan Black",
+    "url": "https://github.com/Brendan-Black"
+  },
+  "plugins": [
+    {
+      "name": "brendan-black",
+      "source": "./plugins/brendan-black",
+      "description": "Skills by Brendan Black, starting with walk-with-me: work through every open question, then record the decisions."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "brendan-black",
+  "displayName": "Brendan Black",
+  "version": "1.0.0",
+  "description": "Skills by Brendan Black, starting with walk-with-me: work through every open question, then record the decisions.",
+  "author": {
+    "name": "Brendan Black",
+    "url": "https://github.com/Brendan-Black"
+  },
+  "homepage": "https://github.com/Brendan-Black/claude-plugins",
+  "repository": "https://github.com/Brendan-Black/claude-plugins",
+  "license": "Unlicense",
+  "keywords": ["skills", "questions", "decisions", "planning"]
+}
