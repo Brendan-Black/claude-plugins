@@ -21,7 +21,15 @@ you'll see the command twice.
 
 ## Updating walk-with-me
 
-Its own repo is the original. Copy `SKILL.md` from there, then raise `version` in the plugin's `plugin.json`.
+The skill is a git submodule: a pinned commit of its own repo. To move to the newest one, run this, raise `version` in the
+plugin's `plugin.json`, then commit:
+
+```
+git submodule update --remote plugins/brendan-black/skills/walk-with-me
+```
+
+Clone this repo with `--recurse-submodules`. Installing needs Claude Code 2.1.295 or later, which fetches the submodule
+itself.
 
 ## License
 

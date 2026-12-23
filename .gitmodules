@@ -1,0 +1,4 @@
+[submodule "plugins/brendan-black/skills/walk-with-me"]
+	path = plugins/brendan-black/skills/walk-with-me
+	url = https://github.com/Brendan-Black/walk-with-me.git
+	branch = main
