@@ -2,3 +2,7 @@
 	path = plugins/brendan-black/skills/walk-with-me
 	url = https://github.com/Brendan-Black/walk-with-me.git
 	branch = main
+[submodule "plugins/microsoft-365-helper"]
+	path = plugins/microsoft-365-helper
+	url = https://github.com/Brendan-Black/microsoft-365-helper.git
+	branch = main
