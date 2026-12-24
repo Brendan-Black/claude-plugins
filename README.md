@@ -21,6 +21,9 @@ In Claude Code:
 [walk-with-me](https://github.com/Brendan-Black/walk-with-me) is also a plugin of its own. Install one or the other, or
 you'll see the command twice.
 
+microsoft-365-helper is available only from this marketplace, not from Anthropic's plugin directory. It runs code of its
+own (a mod), and the directory accepts mods only from Verified organizations.
+
 ## Updating walk-with-me
 
 The skill is a git submodule: a pinned commit of its own repo. To move to the newest one, run this, raise `version` in the
